@@ -11,6 +11,8 @@ const PORT = process.env.PORT || 8000;
 //Added json parsing ability to backend
 app.use(express.json());
 
+//This is future functionalities section to be implemented later
+
 connectDB()
   .then(() => {
     app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
