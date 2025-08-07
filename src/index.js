@@ -1,11 +1,15 @@
 import app from "./app.js";
 import dotenv from "dotenv";
 import connectDB from "./db/index.js";
+import express from "express";
 
 dotenv.config({
   path: "./.env",
 });
 const PORT = process.env.PORT || 8000;
+
+//Added json parsing ability to backend
+app.use(express.json());
 
 connectDB()
   .then(() => {
